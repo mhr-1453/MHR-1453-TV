@@ -82,7 +82,7 @@ https://raw.githubusercontent.com/mhr-1453/MHR-1453-TV/main/mhr-1453-tv.m3u
 </details>
 
 <details>
-<summary>Spor (2)</summary>
+<summary>Spor (3)</summary>
 
 - TRT Spor
 - A Spor
