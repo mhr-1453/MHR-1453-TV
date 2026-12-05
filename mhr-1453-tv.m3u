@@ -37,7 +37,7 @@ https://tv8.daioncdn.net/tv8/tv8.m3u8?app=tv8_web
 https://tv8.daioncdn.net/tv8bucuk/tv8bucuk.m3u8?app=tv8bucuk_web&ce=3&ppid=ee1b3f41775e58db9a2819d5853efc22
 
 #EXTINF:-1 tvg-id="tv4" tvg-logo="https://raw.githubusercontent.com/mhr-1453/MHR-1453-TV/main/logo/TV4.png" group-title="Ulusal",TV4
-https://turkmedya-live.ercdn.net/tv4/tv4.m3u8
+https://tv4-live.lg.mncdn.com/tv4_turkmedya/live.m3u8
 
 #EXTINF:-1 tvg-id="beyaztv" tvg-logo="https://raw.githubusercontent.com/mhr-1453/MHR-1453-TV/main/logo/BeyazTV.png" group-title="Ulusal",Beyaz TV
 https://beyaztv-live.daioncdn.net/beyaztv/beyaztv_720p.m3u8
@@ -91,7 +91,7 @@ https://trkvz-live.ercdn.net/ahaberhd/ahaberhd.m3u8
 https://halktv-live.daioncdn.net/halktv/halktv.m3u8
 
 #EXTINF:-1 tvg-id="tv360" tvg-logo="https://raw.githubusercontent.com/mhr-1453/MHR-1453-TV/main/logo/tv360.png" group-title="Haber",TV360
-https://turkmedya-live.ercdn.net/tv360/tv360.m3u8
+https://360tv-live.lg.mncdn.com/tv360_turkmedya/live.m3u8
 
 #EXTINF:-1 tvg-id="ulketv" tvg-logo="https://raw.githubusercontent.com/mhr-1453/MHR-1453-TV/main/logo/%C3%9ClkeTV.png" group-title="Haber",Ülke TV
 https://livetv.radyotvonline.net/kanal7live/ulketv/chunklist.m3u8
