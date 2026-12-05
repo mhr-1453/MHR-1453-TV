@@ -23,7 +23,7 @@ https://raw.githubusercontent.com/mhr-1453/MHR-1453-TV/main/mhr-1453-tv.m3u
 | Çocuk | 4 |
 | Spor | 3 |
 | Haber | 8 |
-| **Toplam** | **34** |
+| **Toplam** | **35** |
 
 ## 📋 Kanal Listesi
 
