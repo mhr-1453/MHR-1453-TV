@@ -21,7 +21,7 @@ https://raw.githubusercontent.com/mhr-1453/MHR-1453-TV/main/mhr-1453-tv.m3u
 | Yaşam | 2 |
 | Gençlik | 1 |
 | Çocuk | 4 |
-| Spor | 2 |
+| Spor | 3 |
 | Haber | 8 |
 | **Toplam** | **34** |
 
@@ -78,7 +78,7 @@ https://raw.githubusercontent.com/mhr-1453/MHR-1453-TV/main/mhr-1453-tv.m3u
 - TRT Diyanet Çocuk
 - Minika Go
 - Minika Çocuk
-
+- TRT Spor Yıldız
 </details>
 
 <details>
