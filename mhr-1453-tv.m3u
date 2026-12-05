@@ -75,6 +75,9 @@ https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk.m3
 #EXTINF:-1 tvg-id="trtspor" tvg-logo="https://raw.githubusercontent.com/mhr-1453/MHR-1453-TV/main/logo/TrtSpor.png" group-title="Spor",TRT Spor
 https://tv-trtspor1.medya.trt.com.tr/master.m3u8
 
+#EXTINF:-1 tvg-id="trtsporyildiz" tvg-logo="https://raw.githubusercontent.com/mhr-1453/MHR-1453-TV/main/logo/TrtSporY%C4%B1ld%C4%B1z.png" group-title="Spor",TRT Spor Yıldız
+https://tv-trtspor2.medya.trt.com.tr/master.m3u8
+
 #EXTINF:-1 tvg-id="aspor" tvg-logo="https://raw.githubusercontent.com/mhr-1453/MHR-1453-TV/main/logo/Aspor.png" group-title="Spor",A Spor
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8
 
