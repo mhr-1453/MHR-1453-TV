@@ -1,18 +1,16 @@
-# 🇹🇷 MHR-1453 TV
+# MHR-1453 TV
 
-**Türkçe canlı TV kanallarını bir araya getiren M3U oynatma listesi.**
+**Türkçe canlı TV kanallarını tek bir M3U oynatma listesinde toplayan IPTV projesi.**
 
-MHR-1453 TV, farklı kategorilerdeki Türk televizyon kanallarını tek bir oynatma listesinde toplar. M3U destekleyen IPTV uygulamalarıyla kullanılabilir.
+MHR-1453 TV, farklı kategorilerdeki Türk televizyon kanallarını M3U formatında sunar. M3U destekleyen herhangi bir IPTV oynatıcı (VLC, TiviMate, IPTV Smarters vb.) ile kullanabilirsiniz.
 
-## 📺 Oynatma Listesi
+## Oynatma Listesi
 
-Aşağıdaki bağlantıyı kopyalayarak IPTV uygulamanıza ekleyebilirsiniz.
+Aşağıdaki bağlantıyı kopyalayıp IPTV uygulamanıza ekleyin:
 
-```text
 https://raw.githubusercontent.com/mhr-1453/MHR-1453-TV/main/mhr-1453-tv.m3u
-```
 
-## 📡 Kanal Kategorileri
+## Kanal Kategorileri
 
 | Kategori | Kanal Sayısı |
 |:---|---:|
@@ -20,16 +18,14 @@ https://raw.githubusercontent.com/mhr-1453/MHR-1453-TV/main/mhr-1453-tv.m3u
 | Belgesel | 2 |
 | Yaşam | 2 |
 | Gençlik | 1 |
-| Çocuk | 4 |
+| Çocuk | 6 |
 | Spor | 3 |
 | Haber | 8 |
-| **Toplam** | **35** |
+| **Toplam** | **37** |
 
-## 📋 Kanal Listesi
+## Kanal Listesi
 
-<details>
-<summary>Ulusal (15)</summary>
-
+### Ulusal (15)
 - TRT 1
 - TRT 2
 - Kanal 7
@@ -46,51 +42,31 @@ https://raw.githubusercontent.com/mhr-1453/MHR-1453-TV/main/mhr-1453-tv.m3u
 - Beyaz TV
 - Showmax
 
-</details>
-
-<details>
-<summary>Belgesel (2)</summary>
-
+### Belgesel (2)
 - TRT Belgesel
 - DMAX
 
-</details>
-
-<details>
-<summary>Yaşam (2)</summary>
-
+### Yaşam (2)
 - TLC
 - Çiftçi TV
 
-</details>
-
-<details>
-<summary>Gençlik (1)</summary>
-
+### Gençlik (1)
 - TRT Genç
 
-</details>
-
-<details>
-<summary>Çocuk (4)</summary>
-
+### Çocuk (6)
 - TRT Çocuk
 - TRT Diyanet Çocuk
 - Minika Go
 - Minika Çocuk
-</details>
+- Zarok TV
+- Spacetoon
 
-<details>
-<summary>Spor (3)</summary>
-
+### Spor (3)
 - TRT Spor
-- A Spor
 - TRT Spor Yıldız
-</details>
+- A Spor
 
-<details>
-<summary>Haber (8)</summary>
-
+### Haber (8)
 - Bengü Türk
 - NTV
 - TRT Haber
@@ -100,16 +76,14 @@ https://raw.githubusercontent.com/mhr-1453/MHR-1453-TV/main/mhr-1453-tv.m3u
 - TV360
 - Ülke TV
 
-</details>
+## Katkıda Bulunma
 
-## 🤝 Katkıda Bulunma
+Önerilere ve hata bildirimlerine açığım. Katkıda bulunmak için GitHub **Issues** bölümünü kullanabilirsiniz.
 
-Önerilere ve hata bildirimlerine açığım. Katkıda bulunmak için GitHub Issues bölümünü kullanabilirsiniz.
-
-## 📜 Lisans
+## Lisans
 
 Bu proje [MIT License](LICENSE) altında yayımlanmıştır.
 
 ---
 
-**MHR-1453** 🇹🇷
+**MHR-1453**
