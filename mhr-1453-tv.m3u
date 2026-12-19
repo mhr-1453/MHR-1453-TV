@@ -72,6 +72,12 @@ https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago.m3u8
 #EXTINF:-1 tvg-id="minikacocuk" tvg-logo="https://raw.githubusercontent.com/mhr-1453/MHR-1453-TV/main/logo/MinikaCocuk.png" group-title="Çocuk",Minika Çocuk
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk.m3u8
 
+#EXTINF:-1 tvg-id="zaroktv" tvg-logo="https://raw.githubusercontent.com/mhr-1453/MHR-1453-TV/main/logo/zaroktv.png" group-title="Çocuk",Zarok TV
+https://zindikurmanci.zaroktv.com.tr/hls/stream.m3u8
+
+#EXTINF:-1 tvg-id="spacetoon" tvg-logo="https://raw.githubusercontent.com/mhr-1453/MHR-1453-TV/main/logo/spacetoon.png" group-title="Çocuk",Spacetoon
+https://live-tr-next.spacetoongo.com/ST_TR_NEXT/hls/h7qefeiwfbjn1.m3u8
+
 #EXTINF:-1 tvg-id="trtspor" tvg-logo="https://raw.githubusercontent.com/mhr-1453/MHR-1453-TV/main/logo/TrtSpor.png" group-title="Spor",TRT Spor
 https://tv-trtspor1.medya.trt.com.tr/master.m3u8
 
